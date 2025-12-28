@@ -26,7 +26,7 @@ export default function AnimeDetail() {
   return (
     <div className="pb-20">
       {/* Banner */}
-      <div className="relative h-[300px] w-full">
+      <div className="relative h-75 w-full">
         <img
           src={anime.images.jpg.large_image_url}
           alt={anime.title}
